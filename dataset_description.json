@@ -1,0 +1,28 @@
+{
+  "Name": "Multiphasic Value Biases: Raw EEG Data",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Corbett, Elaine",
+    "Martinez-Rodriguez, L. Alexandra",
+    "Judd, Cian",
+    "O'Connell, Redmond G.",
+    "Kelly, Simon P."
+  ],
+  "EthicsApprovals": [
+    "They each provided informed, written consent to the procedures, which were approved by the Ethics Committee of the School of Psychology at Trinity College Dublin, and the Human Research Ethics Committee for the Sciences, at University College Dublin."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.7554/eLife.67711"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.25452/figshare.plus.20428227.v1",
+      "DOI": "10.25452/figshare.plus.20428227.v1",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

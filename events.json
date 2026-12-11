@@ -1,0 +1,41 @@
+{
+  "trial_type": {
+    "Description": "Decoded BioSemi Status trigger category per upstream Figshare+ documentation",
+    "LongName": "Event category"
+  },
+  "value": {
+    "Description": "Raw integer 8-bit trigger value extracted from BioSemi Status channel",
+    "LongName": "Event marker value",
+    "Levels": {
+      "1": "task_start",
+      "4": "fixation_onset",
+      "5": "trigger_5",
+      "7": "cue_neutral",
+      "8": "cue_high_left",
+      "9": "cue_high_right",
+      "20": "response_left",
+      "21": "response_right",
+      "24": "dots_left",
+      "25": "dots_right",
+      "128": "trigger_128",
+      "153": "trigger_153"
+    }
+  },
+  "event_description": {
+    "Description": "Human-readable description of experimental event"
+  },
+  "duration": {
+    "LongName": "Event duration",
+    "Description": "Duration of the event (measured from onset) in seconds. Must be zero, positive, or n/a if unavailable. A zero value indicates an impulse event.",
+    "Units": "s"
+  },
+  "onset": {
+    "LongName": "Event onset",
+    "Description": "Onset (in seconds) of the event, measured from the beginning of the acquisition of the first data point stored in the corresponding recording file. Negative onsets account for events before the first stored data point.",
+    "Units": "s"
+  },
+  "sample": {
+    "LongName": "Event sample",
+    "Description": "Onset of the event according to the sampling scheme of the recorded modality: the sample index in the recording file the events.tsv accompanies, the first sample being 0."
+  }
+}

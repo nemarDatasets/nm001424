@@ -1,0 +1,19 @@
+{
+  "TaskName": "motionbias",
+  "TaskDescription": "Speeded two-alternative forced-choice random-dot motion direction discrimination task under asymmetric value-prior cueing (High-coherence blocked regime), probing multiphasic motor preparation and perceptual bias dynamics.",
+  "SamplingFrequency": 1024.0,
+  "PowerLineFrequency": 50.0,
+  "EEGReference": "CMS/DRL (offline mastoid EXG3/EXG4 available)",
+  "EEGPlacementScheme": "BioSemi 128-channel equiradial ABCD (256-channel ABCDEFGH in P22 ses-03) + 8 EXG",
+  "EEGChannelCount": 130,
+  "EOGChannelCount": 2,
+  "EMGChannelCount": 4,
+  "MISCChannelCount": 0,
+  "TriggerChannelCount": 1,
+  "Manufacturer": "BioSemi",
+  "ManufacturersModelName": "ActiveTwo",
+  "InstitutionName": "Trinity College Dublin / University College Dublin",
+  "SoftwareFilters": "n/a",
+  "RecordingType": "continuous",
+  "RecordingDuration": 490.0
+}

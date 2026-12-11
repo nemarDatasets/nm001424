@@ -1,0 +1,602 @@
+onset	duration	sample	trial_type	value	event_description
+7.0234	0.0010	7192	task_start	1	Start of block/task
+7.0488	0.0010	7218	fixation_onset	4	Fixation cross onset
+7.8350	0.0010	8023	cue_high_left	8	High-value-on-left cue onset
+8.7148	0.0010	8924	dots_right	25	Coherent dot motion rightward onset
+9.0615	0.0010	9279	response_left	20	Left-button response
+9.4873	0.0010	9715	trigger_5	5	BioSemi Status code 5
+10.7139	0.0010	10971	fixation_onset	4	Fixation cross onset
+11.1143	0.0010	11381	cue_high_left	8	High-value-on-left cue onset
+11.9932	0.0010	12281	dots_right	25	Coherent dot motion rightward onset
+12.3799	0.0010	12677	response_left	20	Left-button response
+12.7656	0.0010	13072	trigger_5	5	BioSemi Status code 5
+13.9922	0.0010	14328	fixation_onset	4	Fixation cross onset
+14.3926	0.0010	14738	cue_high_left	8	High-value-on-left cue onset
+15.3115	0.0010	15679	dots_left	24	Coherent dot motion leftward onset
+15.5518	0.0010	15925	response_left	20	Left-button response
+16.0977	0.0010	16484	trigger_5	5	BioSemi Status code 5
+17.3242	0.0010	17740	fixation_onset	4	Fixation cross onset
+17.9248	0.0010	18355	cue_high_right	9	High-value-on-right cue onset
+18.8438	0.0010	19296	dots_right	25	Coherent dot motion rightward onset
+19.1104	0.0010	19569	response_right	21	Right-button response
+19.6299	0.0010	20101	trigger_5	5	BioSemi Status code 5
+20.8564	0.0010	21357	fixation_onset	4	Fixation cross onset
+21.5762	0.0010	22094	cue_high_left	8	High-value-on-left cue onset
+22.4951	0.0010	23035	dots_left	24	Coherent dot motion leftward onset
+22.7617	0.0010	23308	response_left	20	Left-button response
+23.2822	0.0010	23841	trigger_5	5	BioSemi Status code 5
+24.5078	0.0010	25096	fixation_onset	4	Fixation cross onset
+26.5078	0.0010	27144	cue_high_right	9	High-value-on-right cue onset
+27.4268	0.0010	28085	dots_left	24	Coherent dot motion leftward onset
+27.7471	0.0010	28413	response_right	21	Right-button response
+28.2129	0.0010	28890	trigger_5	5	BioSemi Status code 5
+29.4395	0.0010	30146	fixation_onset	4	Fixation cross onset
+37.1162	0.0010	38007	cue_high_right	9	High-value-on-right cue onset
+38.0352	0.0010	38948	dots_right	25	Coherent dot motion rightward onset
+38.3691	0.0010	39290	response_right	21	Right-button response
+38.8223	0.0010	39754	trigger_5	5	BioSemi Status code 5
+40.0488	0.0010	41010	fixation_onset	4	Fixation cross onset
+42.4746	0.0010	43494	cue_high_right	9	High-value-on-right cue onset
+43.3936	0.0010	44435	dots_left	24	Coherent dot motion leftward onset
+43.6865	0.0010	44735	response_left	20	Left-button response
+44.1797	0.0010	45240	trigger_5	5	BioSemi Status code 5
+45.4062	0.0010	46496	fixation_onset	4	Fixation cross onset
+45.8594	0.0010	46960	cue_high_right	9	High-value-on-right cue onset
+46.7783	0.0010	47901	dots_right	25	Coherent dot motion rightward onset
+47.0322	0.0010	48161	response_right	21	Right-button response
+47.5654	0.0010	48707	trigger_5	5	BioSemi Status code 5
+48.7920	0.0010	49963	fixation_onset	4	Fixation cross onset
+49.1914	0.0010	50372	cue_high_right	9	High-value-on-right cue onset
+50.1104	0.0010	51313	dots_left	24	Coherent dot motion leftward onset
+50.3906	0.0010	51600	response_left	20	Left-button response
+50.8975	0.0010	52119	trigger_5	5	BioSemi Status code 5
+52.1240	0.0010	53375	fixation_onset	4	Fixation cross onset
+52.5508	0.0010	53812	cue_high_right	9	High-value-on-right cue onset
+53.4697	0.0010	54753	dots_left	24	Coherent dot motion leftward onset
+53.8164	0.0010	55108	response_left	20	Left-button response
+54.2559	0.0010	55558	trigger_5	5	BioSemi Status code 5
+55.4824	0.0010	56814	fixation_onset	4	Fixation cross onset
+55.9355	0.0010	57278	cue_high_left	8	High-value-on-left cue onset
+56.8145	0.0010	58178	dots_right	25	Coherent dot motion rightward onset
+57.0146	0.0010	58383	response_left	20	Left-button response
+57.5879	0.0010	58970	trigger_5	5	BioSemi Status code 5
+58.8145	0.0010	60226	fixation_onset	4	Fixation cross onset
+59.2412	0.0010	60663	cue_high_left	8	High-value-on-left cue onset
+60.1201	0.0010	61563	dots_right	25	Coherent dot motion rightward onset
+60.3730	0.0010	61822	response_left	20	Left-button response
+60.8936	0.0010	62355	trigger_5	5	BioSemi Status code 5
+62.1191	0.0010	63610	fixation_onset	4	Fixation cross onset
+62.5195	0.0010	64020	cue_high_right	9	High-value-on-right cue onset
+63.3984	0.0010	64920	dots_left	24	Coherent dot motion leftward onset
+63.6924	0.0010	65221	response_right	21	Right-button response
+64.1719	0.0010	65712	trigger_5	5	BioSemi Status code 5
+65.3984	0.0010	66968	fixation_onset	4	Fixation cross onset
+65.7979	0.0010	67377	cue_high_left	8	High-value-on-left cue onset
+66.7168	0.0010	68318	dots_left	24	Coherent dot motion leftward onset
+66.9570	0.0010	68564	response_left	20	Left-button response
+67.5039	0.0010	69124	trigger_5	5	BioSemi Status code 5
+68.7305	0.0010	70380	fixation_onset	4	Fixation cross onset
+69.1299	0.0010	70789	cue_high_right	9	High-value-on-right cue onset
+70.0488	0.0010	71730	dots_right	25	Coherent dot motion rightward onset
+70.2891	0.0010	71976	response_right	21	Right-button response
+70.8359	0.0010	72536	trigger_5	5	BioSemi Status code 5
+72.0625	0.0010	73792	fixation_onset	4	Fixation cross onset
+72.4619	0.0010	74201	cue_high_left	8	High-value-on-left cue onset
+73.3809	0.0010	75142	dots_right	25	Coherent dot motion rightward onset
+73.7012	0.0010	75470	response_right	21	Right-button response
+74.1680	0.0010	75948	trigger_5	5	BioSemi Status code 5
+75.3945	0.0010	77204	fixation_onset	4	Fixation cross onset
+75.9141	0.0010	77736	cue_high_left	8	High-value-on-left cue onset
+76.8330	0.0010	78677	dots_right	25	Coherent dot motion rightward onset
+77.0996	0.0010	78950	response_left	20	Left-button response
+77.6191	0.0010	79482	trigger_5	5	BioSemi Status code 5
+78.8457	0.0010	80738	fixation_onset	4	Fixation cross onset
+80.4326	0.0010	82363	cue_high_left	8	High-value-on-left cue onset
+81.3115	0.0010	83263	dots_left	24	Coherent dot motion leftward onset
+81.6182	0.0010	83577	response_left	20	Left-button response
+82.0840	0.0010	84054	trigger_5	5	BioSemi Status code 5
+83.3105	0.0010	85310	fixation_onset	4	Fixation cross onset
+83.8711	0.0010	85884	cue_high_left	8	High-value-on-left cue onset
+84.7500	0.0010	86784	dots_right	25	Coherent dot motion rightward onset
+85.0166	0.0010	87057	response_left	20	Left-button response
+85.5234	0.0010	87576	trigger_5	5	BioSemi Status code 5
+86.7490	0.0010	88831	fixation_onset	4	Fixation cross onset
+87.2822	0.0010	89377	cue_high_left	8	High-value-on-left cue onset
+88.2021	0.0010	90319	dots_right	25	Coherent dot motion rightward onset
+88.7090	0.0010	90838	response_right	21	Right-button response
+88.9883	0.0010	91124	trigger_5	5	BioSemi Status code 5
+90.2148	0.0010	92380	fixation_onset	4	Fixation cross onset
+90.6699	0.0010	92846	cue_high_left	8	High-value-on-left cue onset
+91.5869	0.0010	93785	dots_left	24	Coherent dot motion leftward onset
+91.8936	0.0010	94099	response_left	20	Left-button response
+92.3740	0.0010	94591	trigger_5	5	BioSemi Status code 5
+93.5996	0.0010	95846	fixation_onset	4	Fixation cross onset
+94.0928	0.0010	96351	cue_high_right	9	High-value-on-right cue onset
+95.0127	0.0010	97293	dots_left	24	Coherent dot motion leftward onset
+95.3320	0.0010	97620	response_left	20	Left-button response
+95.7988	0.0010	98098	trigger_5	5	BioSemi Status code 5
+97.0254	0.0010	99354	fixation_onset	4	Fixation cross onset
+97.4258	0.0010	99764	cue_high_left	8	High-value-on-left cue onset
+98.3047	0.0010	100664	dots_right	25	Coherent dot motion rightward onset
+98.5713	0.0010	100937	response_left	20	Left-button response
+99.0771	0.0010	101455	trigger_5	5	BioSemi Status code 5
+100.3037	0.0010	102711	fixation_onset	4	Fixation cross onset
+100.7041	0.0010	103121	cue_high_right	9	High-value-on-right cue onset
+101.5830	0.0010	104021	dots_left	24	Coherent dot motion leftward onset
+101.8369	0.0010	104281	response_right	21	Right-button response
+102.3564	0.0010	104813	trigger_5	5	BioSemi Status code 5
+103.5830	0.0010	106069	fixation_onset	4	Fixation cross onset
+103.9824	0.0010	106478	cue_high_right	9	High-value-on-right cue onset
+104.8613	0.0010	107378	dots_left	24	Coherent dot motion leftward onset
+105.1016	0.0010	107624	response_right	21	Right-button response
+105.6348	0.0010	108170	trigger_5	5	BioSemi Status code 5
+106.8613	0.0010	109426	fixation_onset	4	Fixation cross onset
+107.2617	0.0010	109836	cue_high_right	9	High-value-on-right cue onset
+108.1406	0.0010	110736	dots_right	25	Coherent dot motion rightward onset
+108.4336	0.0010	111036	response_right	21	Right-button response
+108.9131	0.0010	111527	trigger_5	5	BioSemi Status code 5
+110.1396	0.0010	112783	fixation_onset	4	Fixation cross onset
+110.5928	0.0010	113247	cue_high_left	8	High-value-on-left cue onset
+111.4727	0.0010	114148	dots_left	24	Coherent dot motion leftward onset
+111.8193	0.0010	114503	response_left	20	Left-button response
+112.2451	0.0010	114939	trigger_5	5	BioSemi Status code 5
+113.4717	0.0010	116195	fixation_onset	4	Fixation cross onset
+113.8721	0.0010	116605	cue_high_right	9	High-value-on-right cue onset
+114.7510	0.0010	117505	dots_right	25	Coherent dot motion rightward onset
+115.0439	0.0010	117805	response_right	21	Right-button response
+115.5244	0.0010	118297	trigger_5	5	BioSemi Status code 5
+116.7510	0.0010	119553	fixation_onset	4	Fixation cross onset
+117.2041	0.0010	120017	cue_high_right	9	High-value-on-right cue onset
+118.0830	0.0010	120917	dots_right	25	Coherent dot motion rightward onset
+118.3232	0.0010	121163	response_left	20	Left-button response
+118.8564	0.0010	121709	trigger_5	5	BioSemi Status code 5
+120.0820	0.0010	122964	fixation_onset	4	Fixation cross onset
+120.5361	0.0010	123429	cue_high_right	9	High-value-on-right cue onset
+121.4150	0.0010	124329	dots_right	25	Coherent dot motion rightward onset
+121.6953	0.0010	124616	response_right	21	Right-button response
+122.1885	0.0010	125121	trigger_5	5	BioSemi Status code 5
+123.4141	0.0010	126376	fixation_onset	4	Fixation cross onset
+124.0410	0.0010	127018	cue_high_left	8	High-value-on-left cue onset
+124.9600	0.0010	127959	dots_left	24	Coherent dot motion leftward onset
+125.1865	0.0010	128191	response_left	20	Left-button response
+125.7461	0.0010	128764	trigger_5	5	BioSemi Status code 5
+126.9727	0.0010	130020	fixation_onset	4	Fixation cross onset
+127.6133	0.0010	130676	cue_high_right	9	High-value-on-right cue onset
+128.4922	0.0010	131576	dots_left	24	Coherent dot motion leftward onset
+128.7725	0.0010	131863	response_right	21	Right-button response
+129.2646	0.0010	132367	trigger_5	5	BioSemi Status code 5
+130.4912	0.0010	133623	fixation_onset	4	Fixation cross onset
+131.1182	0.0010	134265	cue_high_left	8	High-value-on-left cue onset
+131.9971	0.0010	135165	dots_right	25	Coherent dot motion rightward onset
+132.2773	0.0010	135452	response_left	20	Left-button response
+132.7705	0.0010	135957	trigger_5	5	BioSemi Status code 5
+133.9971	0.0010	137213	fixation_onset	4	Fixation cross onset
+134.6104	0.0010	137841	cue_high_left	8	High-value-on-left cue onset
+135.5293	0.0010	138782	dots_right	25	Coherent dot motion rightward onset
+135.8096	0.0010	139069	response_left	20	Left-button response
+136.3154	0.0010	139587	trigger_5	5	BioSemi Status code 5
+137.5420	0.0010	140843	fixation_onset	4	Fixation cross onset
+137.9951	0.0010	141307	cue_high_right	9	High-value-on-right cue onset
+138.8740	0.0010	142207	dots_right	25	Coherent dot motion rightward onset
+139.1943	0.0010	142535	response_right	21	Right-button response
+139.6475	0.0010	142999	trigger_5	5	BioSemi Status code 5
+140.8740	0.0010	144255	fixation_onset	4	Fixation cross onset
+141.2744	0.0010	144665	cue_high_right	9	High-value-on-right cue onset
+142.1934	0.0010	145606	dots_left	24	Coherent dot motion leftward onset
+142.5000	0.0010	145920	response_left	20	Left-button response
+142.9795	0.0010	146411	trigger_5	5	BioSemi Status code 5
+144.2061	0.0010	147667	fixation_onset	4	Fixation cross onset
+144.7793	0.0010	148254	cue_high_right	9	High-value-on-right cue onset
+145.6982	0.0010	149195	dots_right	25	Coherent dot motion rightward onset
+146.0449	0.0010	149550	response_left	20	Left-button response
+146.4844	0.0010	150000	trigger_5	5	BioSemi Status code 5
+147.7109	0.0010	151256	fixation_onset	4	Fixation cross onset
+148.1113	0.0010	151666	cue_high_right	9	High-value-on-right cue onset
+149.0303	0.0010	152607	dots_right	25	Coherent dot motion rightward onset
+149.3633	0.0010	152948	response_left	20	Left-button response
+149.8164	0.0010	153412	trigger_5	5	BioSemi Status code 5
+151.0430	0.0010	154668	fixation_onset	4	Fixation cross onset
+151.6963	0.0010	155337	cue_high_right	9	High-value-on-right cue onset
+152.6152	0.0010	156278	dots_right	25	Coherent dot motion rightward onset
+152.9619	0.0010	156633	response_right	21	Right-button response
+153.4023	0.0010	157084	trigger_5	5	BioSemi Status code 5
+154.6279	0.0010	158339	fixation_onset	4	Fixation cross onset
+155.1348	0.0010	158858	cue_high_right	9	High-value-on-right cue onset
+156.0537	0.0010	159799	dots_right	25	Coherent dot motion rightward onset
+156.4678	0.0010	160223	response_right	21	Right-button response
+156.8408	0.0010	160605	trigger_5	5	BioSemi Status code 5
+158.0674	0.0010	161861	fixation_onset	4	Fixation cross onset
+158.7197	0.0010	162529	cue_high_right	9	High-value-on-right cue onset
+159.5996	0.0010	163430	dots_left	24	Coherent dot motion leftward onset
+159.8926	0.0010	163730	response_left	20	Left-button response
+160.3721	0.0010	164221	trigger_5	5	BioSemi Status code 5
+161.5986	0.0010	165477	fixation_onset	4	Fixation cross onset
+162.0654	0.0010	165955	cue_high_right	9	High-value-on-right cue onset
+162.9443	0.0010	166855	dots_left	24	Coherent dot motion leftward onset
+163.3711	0.0010	167292	response_right	21	Right-button response
+163.7178	0.0010	167647	trigger_5	5	BioSemi Status code 5
+164.9443	0.0010	168903	fixation_onset	4	Fixation cross onset
+165.6104	0.0010	169585	cue_high_right	9	High-value-on-right cue onset
+166.4902	0.0010	170486	dots_left	24	Coherent dot motion leftward onset
+166.8096	0.0010	170813	response_left	20	Left-button response
+167.2627	0.0010	171277	trigger_5	5	BioSemi Status code 5
+168.4893	0.0010	172533	fixation_onset	4	Fixation cross onset
+168.8896	0.0010	172943	cue_high_right	9	High-value-on-right cue onset
+169.7686	0.0010	173843	dots_left	24	Coherent dot motion leftward onset
+170.0488	0.0010	174130	response_right	21	Right-button response
+170.5420	0.0010	174635	trigger_5	5	BioSemi Status code 5
+171.7676	0.0010	175890	fixation_onset	4	Fixation cross onset
+172.2490	0.0010	176383	cue_high_left	8	High-value-on-left cue onset
+173.1270	0.0010	177282	dots_left	24	Coherent dot motion leftward onset
+173.4336	0.0010	177596	response_left	20	Left-button response
+173.9004	0.0010	178074	trigger_5	5	BioSemi Status code 5
+175.1270	0.0010	179330	fixation_onset	4	Fixation cross onset
+175.5801	0.0010	179794	cue_high_right	9	High-value-on-right cue onset
+176.4590	0.0010	180694	dots_right	25	Coherent dot motion rightward onset
+176.7656	0.0010	181008	response_right	21	Right-button response
+177.2324	0.0010	181486	trigger_5	5	BioSemi Status code 5
+178.4590	0.0010	182742	fixation_onset	4	Fixation cross onset
+178.8721	0.0010	183165	cue_high_left	8	High-value-on-left cue onset
+179.7910	0.0010	184106	dots_right	25	Coherent dot motion rightward onset
+180.0576	0.0010	184379	response_left	20	Left-button response
+180.5771	0.0010	184911	trigger_5	5	BioSemi Status code 5
+181.8037	0.0010	186167	fixation_onset	4	Fixation cross onset
+182.2041	0.0010	186577	cue_high_right	9	High-value-on-right cue onset
+183.0830	0.0010	187477	dots_right	25	Coherent dot motion rightward onset
+183.3633	0.0010	187764	response_right	21	Right-button response
+183.8564	0.0010	188269	trigger_5	5	BioSemi Status code 5
+185.0830	0.0010	189525	fixation_onset	4	Fixation cross onset
+185.5361	0.0010	189989	cue_high_right	9	High-value-on-right cue onset
+186.4150	0.0010	190889	dots_left	24	Coherent dot motion leftward onset
+186.7080	0.0010	191189	response_left	20	Left-button response
+187.1885	0.0010	191681	trigger_5	5	BioSemi Status code 5
+188.4150	0.0010	192937	fixation_onset	4	Fixation cross onset
+188.8145	0.0010	193346	cue_high_right	9	High-value-on-right cue onset
+189.7334	0.0010	194287	dots_left	24	Coherent dot motion leftward onset
+189.9736	0.0010	194533	response_right	21	Right-button response
+190.5205	0.0010	195093	trigger_5	5	BioSemi Status code 5
+191.7461	0.0010	196348	fixation_onset	4	Fixation cross onset
+194.8125	0.0010	199488	cue_high_left	8	High-value-on-left cue onset
+195.7314	0.0010	200429	dots_right	25	Coherent dot motion rightward onset
+196.1582	0.0010	200866	response_right	21	Right-button response
+196.5176	0.0010	201234	trigger_5	5	BioSemi Status code 5
+197.7441	0.0010	202490	fixation_onset	4	Fixation cross onset
+198.4902	0.0010	203254	cue_high_left	8	High-value-on-left cue onset
+199.3701	0.0010	204155	dots_left	24	Coherent dot motion leftward onset
+199.6367	0.0010	204428	response_left	20	Left-button response
+200.1426	0.0010	204946	trigger_5	5	BioSemi Status code 5
+201.3691	0.0010	206202	fixation_onset	4	Fixation cross onset
+202.1025	0.0010	206953	cue_high_left	8	High-value-on-left cue onset
+203.0215	0.0010	207894	dots_right	25	Coherent dot motion rightward onset
+203.3145	0.0010	208194	response_right	21	Right-button response
+203.8076	0.0010	208699	trigger_5	5	BioSemi Status code 5
+205.0342	0.0010	209955	fixation_onset	4	Fixation cross onset
+205.5010	0.0010	210433	cue_high_right	9	High-value-on-right cue onset
+206.4199	0.0010	211374	dots_right	25	Coherent dot motion rightward onset
+206.7002	0.0010	211661	response_right	21	Right-button response
+207.2070	0.0010	212180	trigger_5	5	BioSemi Status code 5
+208.4326	0.0010	213435	fixation_onset	4	Fixation cross onset
+208.8330	0.0010	213845	cue_high_right	9	High-value-on-right cue onset
+209.7119	0.0010	214745	dots_right	25	Coherent dot motion rightward onset
+209.9922	0.0010	215032	response_right	21	Right-button response
+210.4854	0.0010	215537	trigger_5	5	BioSemi Status code 5
+211.7119	0.0010	216793	fixation_onset	4	Fixation cross onset
+212.1113	0.0010	217202	cue_high_right	9	High-value-on-right cue onset
+213.0312	0.0010	218144	dots_right	25	Coherent dot motion rightward onset
+213.2979	0.0010	218417	response_left	20	Left-button response
+213.8174	0.0010	218949	trigger_5	5	BioSemi Status code 5
+215.0439	0.0010	220205	fixation_onset	4	Fixation cross onset
+215.4961	0.0010	220668	cue_high_left	8	High-value-on-left cue onset
+216.3623	0.0010	221555	dots_left	24	Coherent dot motion leftward onset
+216.6162	0.0010	221815	response_left	20	Left-button response
+217.1494	0.0010	222361	trigger_5	5	BioSemi Status code 5
+218.3760	0.0010	223617	fixation_onset	4	Fixation cross onset
+218.7754	0.0010	224026	cue_high_left	8	High-value-on-left cue onset
+219.6543	0.0010	224926	dots_left	24	Coherent dot motion leftward onset
+219.9219	0.0010	225200	response_right	21	Right-button response
+220.4277	0.0010	225718	trigger_5	5	BioSemi Status code 5
+221.6543	0.0010	226974	fixation_onset	4	Fixation cross onset
+222.1074	0.0010	227438	cue_high_left	8	High-value-on-left cue onset
+222.9863	0.0010	228338	dots_left	24	Coherent dot motion leftward onset
+223.3203	0.0010	228680	response_right	21	Right-button response
+223.7598	0.0010	229130	trigger_5	5	BioSemi Status code 5
+224.9863	0.0010	230386	fixation_onset	4	Fixation cross onset
+225.3857	0.0010	230795	cue_high_right	9	High-value-on-right cue onset
+226.2656	0.0010	231696	dots_left	24	Coherent dot motion leftward onset
+226.6523	0.0010	232092	response_left	20	Left-button response
+227.0381	0.0010	232487	trigger_5	5	BioSemi Status code 5
+228.2646	0.0010	233743	fixation_onset	4	Fixation cross onset
+228.6650	0.0010	234153	cue_high_right	9	High-value-on-right cue onset
+229.5840	0.0010	235094	dots_right	25	Coherent dot motion rightward onset
+229.8506	0.0010	235367	response_right	21	Right-button response
+230.3701	0.0010	235899	trigger_5	5	BioSemi Status code 5
+231.5967	0.0010	237155	fixation_onset	4	Fixation cross onset
+232.0498	0.0010	237619	cue_high_right	9	High-value-on-right cue onset
+232.9297	0.0010	238520	dots_left	24	Coherent dot motion leftward onset
+233.1689	0.0010	238765	response_right	21	Right-button response
+233.7021	0.0010	239311	trigger_5	5	BioSemi Status code 5
+234.9287	0.0010	240567	fixation_onset	4	Fixation cross onset
+235.3291	0.0010	240977	cue_high_left	8	High-value-on-left cue onset
+236.2480	0.0010	241918	dots_left	24	Coherent dot motion leftward onset
+236.6084	0.0010	242287	response_left	20	Left-button response
+237.0342	0.0010	242723	trigger_5	5	BioSemi Status code 5
+238.2607	0.0010	243979	fixation_onset	4	Fixation cross onset
+238.6611	0.0010	244389	cue_high_left	8	High-value-on-left cue onset
+239.5801	0.0010	245330	dots_right	25	Coherent dot motion rightward onset
+239.9531	0.0010	245712	response_left	20	Left-button response
+240.3662	0.0010	246135	trigger_5	5	BioSemi Status code 5
+241.5928	0.0010	247391	fixation_onset	4	Fixation cross onset
+242.2324	0.0010	248046	cue_high_right	9	High-value-on-right cue onset
+243.1514	0.0010	248987	dots_right	25	Coherent dot motion rightward onset
+243.4590	0.0010	249302	response_right	21	Right-button response
+243.9385	0.0010	249793	trigger_5	5	BioSemi Status code 5
+245.1650	0.0010	251049	fixation_onset	4	Fixation cross onset
+245.7510	0.0010	251649	cue_high_right	9	High-value-on-right cue onset
+246.6699	0.0010	252590	dots_right	25	Coherent dot motion rightward onset
+246.9639	0.0010	252891	response_left	20	Left-button response
+247.4570	0.0010	253396	trigger_5	5	BioSemi Status code 5
+248.6836	0.0010	254652	fixation_onset	4	Fixation cross onset
+249.0830	0.0010	255061	cue_high_left	8	High-value-on-left cue onset
+249.9619	0.0010	255961	dots_left	24	Coherent dot motion leftward onset
+250.2422	0.0010	256248	response_left	20	Left-button response
+250.7354	0.0010	256753	trigger_5	5	BioSemi Status code 5
+251.9619	0.0010	258009	fixation_onset	4	Fixation cross onset
+252.3623	0.0010	258419	cue_high_left	8	High-value-on-left cue onset
+253.2812	0.0010	259360	dots_left	24	Coherent dot motion leftward onset
+253.6006	0.0010	259687	response_left	20	Left-button response
+254.0674	0.0010	260165	trigger_5	5	BioSemi Status code 5
+255.2939	0.0010	261421	fixation_onset	4	Fixation cross onset
+255.8535	0.0010	261994	cue_high_left	8	High-value-on-left cue onset
+256.7324	0.0010	262894	dots_right	25	Coherent dot motion rightward onset
+257.1191	0.0010	263290	response_right	21	Right-button response
+257.5059	0.0010	263686	trigger_5	5	BioSemi Status code 5
+258.7324	0.0010	264942	fixation_onset	4	Fixation cross onset
+259.1328	0.0010	265352	cue_high_right	9	High-value-on-right cue onset
+260.0518	0.0010	266293	dots_left	24	Coherent dot motion leftward onset
+260.3848	0.0010	266634	response_left	20	Left-button response
+260.8379	0.0010	267098	trigger_5	5	BioSemi Status code 5
+262.0645	0.0010	268354	fixation_onset	4	Fixation cross onset
+262.5713	0.0010	268873	cue_high_right	9	High-value-on-right cue onset
+263.4902	0.0010	269814	dots_left	24	Coherent dot motion leftward onset
+263.7969	0.0010	270128	response_right	21	Right-button response
+264.2764	0.0010	270619	trigger_5	5	BioSemi Status code 5
+265.5029	0.0010	271875	fixation_onset	4	Fixation cross onset
+265.9561	0.0010	272339	cue_high_right	9	High-value-on-right cue onset
+266.8350	0.0010	273239	dots_right	25	Coherent dot motion rightward onset
+267.1553	0.0010	273567	response_right	21	Right-button response
+267.6084	0.0010	274031	trigger_5	5	BioSemi Status code 5
+268.8350	0.0010	275287	fixation_onset	4	Fixation cross onset
+269.2881	0.0010	275751	cue_high_left	8	High-value-on-left cue onset
+270.1680	0.0010	276652	dots_right	25	Coherent dot motion rightward onset
+270.4346	0.0010	276925	response_left	20	Left-button response
+270.9404	0.0010	277443	trigger_5	5	BioSemi Status code 5
+272.1670	0.0010	278699	fixation_onset	4	Fixation cross onset
+272.5801	0.0010	279122	cue_high_left	8	High-value-on-left cue onset
+273.4990	0.0010	280063	dots_right	25	Coherent dot motion rightward onset
+273.9258	0.0010	280500	response_right	21	Right-button response
+274.2861	0.0010	280869	trigger_5	5	BioSemi Status code 5
+275.5127	0.0010	282125	fixation_onset	4	Fixation cross onset
+277.7383	0.0010	284404	cue_high_right	9	High-value-on-right cue onset
+278.6172	0.0010	285304	dots_right	25	Coherent dot motion rightward onset
+278.9512	0.0010	285646	response_right	21	Right-button response
+279.3906	0.0010	286096	trigger_5	5	BioSemi Status code 5
+280.6182	0.0010	287353	fixation_onset	4	Fixation cross onset
+281.0166	0.0010	287761	cue_high_left	8	High-value-on-left cue onset
+281.9355	0.0010	288702	dots_left	24	Coherent dot motion leftward onset
+282.2432	0.0010	289017	response_left	20	Left-button response
+282.7227	0.0010	289508	trigger_5	5	BioSemi Status code 5
+283.9492	0.0010	290764	fixation_onset	4	Fixation cross onset
+284.4023	0.0010	291228	cue_high_left	8	High-value-on-left cue onset
+285.2812	0.0010	292128	dots_right	25	Coherent dot motion rightward onset
+285.6016	0.0010	292456	response_right	21	Right-button response
+286.0547	0.0010	292920	trigger_5	5	BioSemi Status code 5
+287.2812	0.0010	294176	fixation_onset	4	Fixation cross onset
+287.6807	0.0010	294585	cue_high_left	8	High-value-on-left cue onset
+288.5996	0.0010	295526	dots_left	24	Coherent dot motion leftward onset
+288.9463	0.0010	295881	response_right	21	Right-button response
+289.3867	0.0010	296332	trigger_5	5	BioSemi Status code 5
+290.6133	0.0010	297588	fixation_onset	4	Fixation cross onset
+291.0391	0.0010	298024	cue_high_right	9	High-value-on-right cue onset
+291.9189	0.0010	298925	dots_left	24	Coherent dot motion leftward onset
+292.2920	0.0010	299307	response_left	20	Left-button response
+292.6914	0.0010	299716	trigger_5	5	BioSemi Status code 5
+293.9180	0.0010	300972	fixation_onset	4	Fixation cross onset
+295.4512	0.0010	302542	cue_high_right	9	High-value-on-right cue onset
+296.3701	0.0010	303483	dots_left	24	Coherent dot motion leftward onset
+296.6230	0.0010	303742	response_right	21	Right-button response
+297.1572	0.0010	304289	trigger_5	5	BioSemi Status code 5
+298.3828	0.0010	305544	fixation_onset	4	Fixation cross onset
+299.0098	0.0010	306186	cue_high_right	9	High-value-on-right cue onset
+299.9287	0.0010	307127	dots_right	25	Coherent dot motion rightward onset
+300.2090	0.0010	307414	response_right	21	Right-button response
+300.7148	0.0010	307932	trigger_5	5	BioSemi Status code 5
+301.9414	0.0010	309188	fixation_onset	4	Fixation cross onset
+302.3945	0.0010	309652	cue_high_left	8	High-value-on-left cue onset
+303.2734	0.0010	310552	dots_left	24	Coherent dot motion leftward onset
+303.5938	0.0010	310880	response_left	20	Left-button response
+304.0469	0.0010	311344	trigger_5	5	BioSemi Status code 5
+305.2734	0.0010	312600	fixation_onset	4	Fixation cross onset
+305.7002	0.0010	313037	cue_high_right	9	High-value-on-right cue onset
+306.5791	0.0010	313937	dots_right	25	Coherent dot motion rightward onset
+306.8857	0.0010	314251	response_right	21	Right-button response
+307.3525	0.0010	314729	trigger_5	5	BioSemi Status code 5
+308.5791	0.0010	315985	fixation_onset	4	Fixation cross onset
+309.2188	0.0010	316640	cue_high_left	8	High-value-on-left cue onset
+310.0977	0.0010	317540	dots_right	25	Coherent dot motion rightward onset
+310.3916	0.0010	317841	response_left	20	Left-button response
+310.8711	0.0010	318332	trigger_5	5	BioSemi Status code 5
+312.0977	0.0010	319588	fixation_onset	4	Fixation cross onset
+312.7783	0.0010	320285	cue_high_right	9	High-value-on-right cue onset
+313.6963	0.0010	321225	dots_right	25	Coherent dot motion rightward onset
+314.0166	0.0010	321553	response_left	20	Left-button response
+314.4824	0.0010	322030	trigger_5	5	BioSemi Status code 5
+315.7090	0.0010	323286	fixation_onset	4	Fixation cross onset
+316.1094	0.0010	323696	cue_high_left	8	High-value-on-left cue onset
+316.9883	0.0010	324596	dots_left	24	Coherent dot motion leftward onset
+317.2949	0.0010	324910	response_left	20	Left-button response
+317.7617	0.0010	325388	trigger_5	5	BioSemi Status code 5
+318.9873	0.0010	326643	fixation_onset	4	Fixation cross onset
+319.6279	0.0010	327299	cue_high_right	9	High-value-on-right cue onset
+320.5068	0.0010	328199	dots_right	25	Coherent dot motion rightward onset
+320.7734	0.0010	328472	response_right	21	Right-button response
+321.2803	0.0010	328991	trigger_5	5	BioSemi Status code 5
+322.5068	0.0010	330247	fixation_onset	4	Fixation cross onset
+322.9326	0.0010	330683	cue_high_left	8	High-value-on-left cue onset
+323.8525	0.0010	331625	dots_right	25	Coherent dot motion rightward onset
+324.2119	0.0010	331993	response_right	21	Right-button response
+324.6387	0.0010	332430	trigger_5	5	BioSemi Status code 5
+325.8652	0.0010	333686	fixation_onset	4	Fixation cross onset
+326.2646	0.0010	334095	cue_high_left	8	High-value-on-left cue onset
+327.1445	0.0010	334996	dots_left	24	Coherent dot motion leftward onset
+327.4639	0.0010	335323	response_right	21	Right-button response
+327.9170	0.0010	335787	trigger_5	5	BioSemi Status code 5
+329.1436	0.0010	337043	fixation_onset	4	Fixation cross onset
+329.7832	0.0010	337698	cue_high_left	8	High-value-on-left cue onset
+330.6631	0.0010	338599	dots_left	24	Coherent dot motion leftward onset
+330.9697	0.0010	338913	response_left	20	Left-button response
+331.4355	0.0010	339390	trigger_5	5	BioSemi Status code 5
+332.6621	0.0010	340646	fixation_onset	4	Fixation cross onset
+333.1152	0.0010	341110	cue_high_left	8	High-value-on-left cue onset
+333.9941	0.0010	342010	dots_left	24	Coherent dot motion leftward onset
+334.3682	0.0010	342393	response_left	20	Left-button response
+334.7676	0.0010	342802	trigger_5	5	BioSemi Status code 5
+335.9941	0.0010	344058	fixation_onset	4	Fixation cross onset
+336.4482	0.0010	344523	cue_high_left	8	High-value-on-left cue onset
+337.3672	0.0010	345464	dots_left	24	Coherent dot motion leftward onset
+337.6465	0.0010	345750	response_right	21	Right-button response
+338.1533	0.0010	346269	trigger_5	5	BioSemi Status code 5
+339.3799	0.0010	347525	fixation_onset	4	Fixation cross onset
+339.8330	0.0010	347989	cue_high_left	8	High-value-on-left cue onset
+340.7520	0.0010	348930	dots_left	24	Coherent dot motion leftward onset
+341.0986	0.0010	349285	response_left	20	Left-button response
+341.5381	0.0010	349735	trigger_5	5	BioSemi Status code 5
+342.7646	0.0010	350991	fixation_onset	4	Fixation cross onset
+344.2441	0.0010	352506	cue_high_left	8	High-value-on-left cue onset
+345.1230	0.0010	353406	dots_left	24	Coherent dot motion leftward onset
+345.4297	0.0010	353720	response_left	20	Left-button response
+345.8965	0.0010	354198	trigger_5	5	BioSemi Status code 5
+347.1230	0.0010	355454	fixation_onset	4	Fixation cross onset
+347.5762	0.0010	355918	cue_high_left	8	High-value-on-left cue onset
+348.4551	0.0010	356818	dots_left	24	Coherent dot motion leftward onset
+348.7754	0.0010	357146	response_left	20	Left-button response
+349.2285	0.0010	357610	trigger_5	5	BioSemi Status code 5
+350.4551	0.0010	358866	fixation_onset	4	Fixation cross onset
+350.9082	0.0010	359330	cue_high_left	8	High-value-on-left cue onset
+351.7871	0.0010	360230	dots_right	25	Coherent dot motion rightward onset
+352.1074	0.0010	360558	response_right	21	Right-button response
+352.5605	0.0010	361022	trigger_5	5	BioSemi Status code 5
+353.7881	0.0010	362279	fixation_onset	4	Fixation cross onset
+354.2539	0.0010	362756	cue_high_left	8	High-value-on-left cue onset
+355.1729	0.0010	363697	dots_right	25	Coherent dot motion rightward onset
+355.5459	0.0010	364079	response_right	21	Right-button response
+355.9590	0.0010	364502	trigger_5	5	BioSemi Status code 5
+357.1855	0.0010	365758	fixation_onset	4	Fixation cross onset
+357.7852	0.0010	366372	cue_high_left	8	High-value-on-left cue onset
+358.6641	0.0010	367272	dots_right	25	Coherent dot motion rightward onset
+358.9844	0.0010	367600	response_left	20	Left-button response
+359.4375	0.0010	368064	trigger_5	5	BioSemi Status code 5
+360.6641	0.0010	369320	fixation_onset	4	Fixation cross onset
+361.1172	0.0010	369784	cue_high_right	9	High-value-on-right cue onset
+362.0371	0.0010	370726	dots_right	25	Coherent dot motion rightward onset
+362.3701	0.0010	371067	response_right	21	Right-button response
+362.8232	0.0010	371531	trigger_5	5	BioSemi Status code 5
+364.0498	0.0010	372787	fixation_onset	4	Fixation cross onset
+364.8096	0.0010	373565	cue_high_right	9	High-value-on-right cue onset
+365.6885	0.0010	374465	dots_left	24	Coherent dot motion leftward onset
+366.1279	0.0010	374915	response_left	20	Left-button response
+366.4619	0.0010	375257	trigger_5	5	BioSemi Status code 5
+367.6875	0.0010	376512	fixation_onset	4	Fixation cross onset
+370.0488	0.0010	378930	cue_high_left	8	High-value-on-left cue onset
+370.9268	0.0010	379829	dots_right	25	Coherent dot motion rightward onset
+371.2998	0.0010	380211	response_right	21	Right-button response
+371.6992	0.0010	380620	trigger_5	5	BioSemi Status code 5
+372.9258	0.0010	381876	fixation_onset	4	Fixation cross onset
+375.9111	0.0010	384933	cue_high_left	8	High-value-on-left cue onset
+376.8301	0.0010	385874	dots_right	25	Coherent dot motion rightward onset
+377.0840	0.0010	386134	response_left	20	Left-button response
+377.6172	0.0010	386680	trigger_5	5	BioSemi Status code 5
+378.8438	0.0010	387936	fixation_onset	4	Fixation cross onset
+379.4697	0.0010	388577	cue_high_right	9	High-value-on-right cue onset
+380.3887	0.0010	389518	dots_left	24	Coherent dot motion leftward onset
+380.7354	0.0010	389873	response_right	21	Right-button response
+381.1758	0.0010	390324	trigger_5	5	BioSemi Status code 5
+382.4014	0.0010	391579	fixation_onset	4	Fixation cross onset
+384.2275	0.0010	393449	cue_high_left	8	High-value-on-left cue onset
+385.1475	0.0010	394391	dots_right	25	Coherent dot motion rightward onset
+385.5068	0.0010	394759	response_left	20	Left-button response
+385.9336	0.0010	395196	trigger_5	5	BioSemi Status code 5
+387.1602	0.0010	396452	fixation_onset	4	Fixation cross onset
+387.5596	0.0010	396861	cue_high_left	8	High-value-on-left cue onset
+388.4395	0.0010	397762	dots_left	24	Coherent dot motion leftward onset
+388.7988	0.0010	398130	response_left	20	Left-button response
+389.2119	0.0010	398553	trigger_5	5	BioSemi Status code 5
+390.4385	0.0010	399809	fixation_onset	4	Fixation cross onset
+390.8389	0.0010	400219	cue_high_right	9	High-value-on-right cue onset
+391.7178	0.0010	401119	dots_left	24	Coherent dot motion leftward onset
+392.1309	0.0010	401542	response_left	20	Left-button response
+392.4912	0.0010	401911	trigger_5	5	BioSemi Status code 5
+393.7168	0.0010	403166	fixation_onset	4	Fixation cross onset
+394.1172	0.0010	403576	cue_high_right	9	High-value-on-right cue onset
+394.9961	0.0010	404476	dots_right	25	Coherent dot motion rightward onset
+395.3027	0.0010	404790	response_right	21	Right-button response
+395.7695	0.0010	405268	trigger_5	5	BioSemi Status code 5
+396.9961	0.0010	406524	fixation_onset	4	Fixation cross onset
+397.7158	0.0010	407261	cue_high_left	8	High-value-on-left cue onset
+398.5947	0.0010	408161	dots_left	24	Coherent dot motion leftward onset
+398.8887	0.0010	408462	response_left	20	Left-button response
+399.3682	0.0010	408953	trigger_5	5	BioSemi Status code 5
+400.5947	0.0010	410209	fixation_onset	4	Fixation cross onset
+401.0479	0.0010	410673	cue_high_left	8	High-value-on-left cue onset
+401.9668	0.0010	411614	dots_left	24	Coherent dot motion leftward onset
+402.2607	0.0010	411915	response_left	20	Left-button response
+402.7529	0.0010	412419	trigger_5	5	BioSemi Status code 5
+403.9795	0.0010	413675	fixation_onset	4	Fixation cross onset
+406.0859	0.0010	415832	cue_high_right	9	High-value-on-right cue onset
+407.0049	0.0010	416773	dots_left	24	Coherent dot motion leftward onset
+407.3916	0.0010	417169	response_right	21	Right-button response
+407.7910	0.0010	417578	trigger_5	5	BioSemi Status code 5
+409.0176	0.0010	418834	fixation_onset	4	Fixation cross onset
+409.4707	0.0010	419298	cue_high_left	8	High-value-on-left cue onset
+410.3896	0.0010	420239	dots_left	24	Coherent dot motion leftward onset
+410.6699	0.0010	420526	response_left	20	Left-button response
+411.1768	0.0010	421045	trigger_5	5	BioSemi Status code 5
+412.4033	0.0010	422301	fixation_onset	4	Fixation cross onset
+412.8027	0.0010	422710	cue_high_right	9	High-value-on-right cue onset
+413.6816	0.0010	423610	dots_left	24	Coherent dot motion leftward onset
+414.1357	0.0010	424075	response_right	21	Right-button response
+414.4551	0.0010	424402	trigger_5	5	BioSemi Status code 5
+415.6816	0.0010	425658	fixation_onset	4	Fixation cross onset
+416.0820	0.0010	426068	cue_high_right	9	High-value-on-right cue onset
+417.0010	0.0010	427009	dots_left	24	Coherent dot motion leftward onset
+417.3076	0.0010	427323	response_left	20	Left-button response
+417.7871	0.0010	427814	trigger_5	5	BioSemi Status code 5
+419.0137	0.0010	429070	fixation_onset	4	Fixation cross onset
+419.4141	0.0010	429480	cue_high_right	9	High-value-on-right cue onset
+420.3330	0.0010	430421	dots_left	24	Coherent dot motion leftward onset
+420.5996	0.0010	430694	response_right	21	Right-button response
+421.1191	0.0010	431226	trigger_5	5	BioSemi Status code 5
+422.3457	0.0010	432482	fixation_onset	4	Fixation cross onset
+422.7988	0.0010	432946	cue_high_left	8	High-value-on-left cue onset
+423.6777	0.0010	433846	dots_right	25	Coherent dot motion rightward onset
+424.0518	0.0010	434229	response_left	20	Left-button response
+424.4512	0.0010	434638	trigger_5	5	BioSemi Status code 5
+425.6777	0.0010	435894	fixation_onset	4	Fixation cross onset
+426.2236	0.0010	436453	cue_high_right	9	High-value-on-right cue onset
+427.1436	0.0010	437395	dots_right	25	Coherent dot motion rightward onset
+427.4502	0.0010	437709	response_right	21	Right-button response
+427.9297	0.0010	438200	trigger_5	5	BioSemi Status code 5
+429.1562	0.0010	439456	fixation_onset	4	Fixation cross onset
+429.6094	0.0010	439920	cue_high_left	8	High-value-on-left cue onset
+430.5283	0.0010	440861	dots_right	25	Coherent dot motion rightward onset
+430.8623	0.0010	441203	response_right	21	Right-button response
+431.3154	0.0010	441667	trigger_5	5	BioSemi Status code 5
+432.5410	0.0010	442922	fixation_onset	4	Fixation cross onset
+432.9414	0.0010	443332	cue_high_right	9	High-value-on-right cue onset
+433.8604	0.0010	444273	dots_left	24	Coherent dot motion leftward onset
+434.1943	0.0010	444615	response_left	20	Left-button response
+434.6465	0.0010	445078	trigger_5	5	BioSemi Status code 5
+435.8730	0.0010	446334	fixation_onset	4	Fixation cross onset
+436.2734	0.0010	446744	cue_high_left	8	High-value-on-left cue onset
+437.1523	0.0010	447644	dots_right	25	Coherent dot motion rightward onset
+437.4590	0.0010	447958	response_right	21	Right-button response
+437.9258	0.0010	448436	trigger_5	5	BioSemi Status code 5
