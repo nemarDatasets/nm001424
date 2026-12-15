@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Multiphasic Value Biases: Raw EEG Data",
+  "description": "Raw high-density BioSemi ActiveTwo EEG recordings from 18 participants performing a speeded random-dot motion direction discrimination task with asymmetric value-prior cues. Recordings include external EOG, mastoid, thumb EMG and physiological channels, across high-coherence, low-coherence, interleaved and neutral practice blocks. The data are organized in BIDS-EEG format and support investigation of how value biases evolve during fast-paced decisions.",
+  "methods_description": "Continuous 24-bit BioSemi ActiveTwo recordings at 1024 Hz (128-channel) or 2048 Hz (256-channel, sub-22 ses-03), with external EOG, mastoid and thumb EMG electrodes plus GSR, respiration, plethysmograph and temperature channels where present. Trigger codes from the Status channel mark task start, fixation, cue type, dot motion direction and response. BDF header identifying fields were scrubbed for de-identification.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Corbett, Elaine": {
       "orcid": "0000-0001-7009-5867"
@@ -26,6 +31,30 @@
       "orcid": "0000-0003-4981-3099"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Decision Making",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
+    },
+    {
+      "term": "value bias"
+    },
+    {
+      "term": "random-dot motion"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "perceptual decision-making"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.25452/figshare.plus.20428227.v1",
@@ -48,14 +77,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Multiphasic Value Biases: Raw EEG Data",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "96.79 GB (461 files)"
   ],
@@ -64,33 +90,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "Raw high-density BioSemi EEG recordings from 18 participants performing a speeded random-dot motion direction discrimination task with asymmetric value-prior cues. Blocks included high-coherence, low-coherence, interleaved, and neutral practice conditions, with additional EOG, mastoid, thumb EMG and physiological channels. The dataset was reorganized into BIDS-EEG from the original Figshare+ deposit and supports investigation of multiphasic value biases in fast-paced decisions.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (128 channels at 1024 Hz; 256 channels at 2048 Hz for one session) with external EOG, mastoid, and thumb EMG electrodes plus physiological channels. Triggers on the Status channel marked task start, fixation, cue type, dot motion direction, and left/right responses. BDF header identifying fields were scrubbed for de-identification.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "perceptual decision making"
-    },
-    {
-      "term": "value bias"
-    },
-    {
-      "term": "random-dot motion"
-    },
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "Electrooculography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004585"
-    }
-  ],
-  "source_hash": "9eb8170f00bb02659e602724a502d07591eb17cf46e9bc711a22c53b8f70d0af"
+  "source_hash": "8a4037fc862c4f37d134ac2f2c1afc9e419772b1ebb3ea94b660bf9e976fbdc1"
 }
